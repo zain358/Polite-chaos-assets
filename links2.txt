@@ -1,0 +1,117 @@
+<svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 32 32"
+                fill="none"
+                className="icon"
+              >
+                <path
+                  d="M16 26.6665L16 5.33317"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                ></path>
+                <path
+                  d="M22.6667 19.9999L16 26.6665L9.33337 19.9998"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                ></path>
+              </svg>
+
+ <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="100%"
+                                viewBox="0 0 32 32"
+                                fill="none"
+                                className="icon"
+                            >
+                                <path
+                                    d="M16 26.6665L16 5.33317"
+                                    stroke="currentColor"
+                                    strokeWidth="1.5"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                ></path>
+                                <path
+                                    d="M22.6667 19.9999L16 26.6665L9.33337 19.9998"
+                                    stroke="currentColor"
+                                    strokeWidth="1.5"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                ></path>
+                            </svg>
+
+const workItems = useMemo(
+        () => [
+            {
+                index: "01",
+                name: "Citychild",
+                href: "/sample-project",
+                variant: "variant-1",
+                images: [
+                    "/work/work_1_1.jpg",
+                    "/work/work_1_2.jpg",
+                    "/work/work_1_3.jpg",
+                ],
+            },
+            {
+                index: "02",
+                name: "Chrome Saint",
+                href: "/sample-project",
+                variant: "variant-2",
+                images: [
+                    "/work/work_2_1.jpg",
+                    "/work/work_2_2.jpg",
+                    "/work/work_2_3.jpg",
+                ],
+            },
+            {
+                index: "03",
+                name: "G-Dream",
+                href: "/sample-project",
+                variant: "variant-2",
+                images: [
+                    "/work/work_3_1.jpg",
+                    "/work/work_3_2.jpg",
+                    "/work/work_3_3.jpg",
+                ],
+            },
+            {
+                index: "04",
+                name: "Stoneface",
+                href: "/sample-project",
+                variant: "variant-3",
+                images: [
+                    "/work/work_4_1.jpg",
+                    "/work/work_4_2.jpg",
+                    "/work/work_4_3.jpg",
+                ],
+            },
+            {
+                index: "05",
+                name: "Amber Cloak",
+                href: "/sample-project",
+                variant: "variant-1",
+                images: [
+                    "/work/work_5_1.jpg",
+                    "/work/work_5_2.jpg",
+                    "/work/work_5_3.jpg",
+                ],
+            },
+            {
+                index: "06",
+                name: "Paper Blade",
+                href: "/sample-project",
+                variant: "variant-2",
+                images: [
+                    "/work/work_6_1.jpg",
+                    "/work/work_6_2.jpg",
+                    "/work/work_6_3.jpg",
+                ],
+            },
+        ],
+        []
+    );
